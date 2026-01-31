@@ -1,0 +1,33 @@
+{
+  "linkedin": {
+    "client_id": "YOUR_CLIENT_ID",
+    "client_secret": "YOUR_CLIENT_SECRET",
+    "access_token": "",
+    "refresh_token": ""
+  },
+  "posting": {
+    "default_visibility": "PUBLIC",
+    "hashtags": ["AI", "MentalHealth", "Innovation", "Tech"],
+    "signature": "\n\n---\nפורסם באמצעות LinkedIn Auto Agent"
+  },
+  "templates": {
+    "event_announcement": {
+      "prefix": "שמחים להזמין אתכם!",
+      "suffix": "\nנשמח לראותכם!"
+    },
+    "update": {
+      "prefix": "עדכון חשוב:",
+      "suffix": ""
+    },
+    "reminder": {
+      "prefix": "תזכורת!",
+      "suffix": "\nאל תפספסו!"
+    }
+  },
+  "schedule": {
+    "enabled": false,
+    "timezone": "Asia/Jerusalem",
+    "preferred_hours": [9, 12, 17],
+    "preferred_days": ["Sunday", "Tuesday", "Thursday"]
+  }
+}

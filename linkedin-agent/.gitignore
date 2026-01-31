@@ -1,0 +1,24 @@
+# Configuration with secrets
+config.json
+
+# Logs
+logs/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+*.so
+.env
+venv/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Queue (optional - remove if you want to track scheduled posts)
+posts/queue.json
