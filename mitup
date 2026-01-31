@@ -59,8 +59,9 @@
         }
         
         .category-card h2 {
-            text-align: center
-        
+            text-align: center;
+        }
+
         .stats-container {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
